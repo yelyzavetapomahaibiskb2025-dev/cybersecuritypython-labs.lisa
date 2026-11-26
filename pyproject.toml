@@ -1,0 +1,3 @@
+[tool.ruff.lint.per-file-ignores]
+# Контракт ЛР №4 вимагає ValueError для будь-якого порушення структури даних.
+"labs/lab04/analysis.py" = ["TRY004"]
