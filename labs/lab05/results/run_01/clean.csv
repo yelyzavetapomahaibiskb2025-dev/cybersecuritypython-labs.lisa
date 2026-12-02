@@ -1,0 +1,7 @@
+source_file,card_index,record_id,observed_at,group,x,y
+page_1.html,1,m-001,2026-12-01,group-1,10.5,20.2
+page_1.html,2,m-002,2026-12-02,group-1,15.0,31.4
+page_1.html,3,m-003,2026-12-03,group-2,22.3,44.8
+page_2.html,1,m-004,2026-12-04,group-3,18.2,36.5
+page_2.html,2,m-005,2026-12-05,group-4,25.7,51.9
+page_2.html,3,m-006,2026-12-06,group-4,30.1,60.0

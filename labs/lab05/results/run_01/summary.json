@@ -1,0 +1,44 @@
+{
+  "variant": 15,
+  "threshold": 500,
+  "quality": {
+    "raw_count": 6,
+    "rejected_count": 0,
+    "duplicate_count": 0,
+    "clean_count": 6,
+    "missing_y_count": 0
+  },
+  "numpy_summary": {
+    "mean_y": 40.8,
+    "std_y": 13.15966058326227
+  },
+  "correlation": {
+    "overall": {
+      "pairs": 6,
+      "r": 0.9987033106849434,
+      "status": "ok"
+    },
+    "by_group": {
+      "group-1": {
+        "pairs": 2,
+        "r": null,
+        "status": "insufficient_data"
+      },
+      "group-2": {
+        "pairs": 1,
+        "r": null,
+        "status": "insufficient_data"
+      },
+      "group-3": {
+        "pairs": 1,
+        "r": null,
+        "status": "insufficient_data"
+      },
+      "group-4": {
+        "pairs": 2,
+        "r": null,
+        "status": "insufficient_data"
+      }
+    }
+  }
+}
